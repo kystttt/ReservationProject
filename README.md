@@ -1,0 +1,1 @@
+# My first spring boot application (easy CRUD) with PostgreSQL (Spring Data JPA)
